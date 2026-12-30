@@ -2,13 +2,15 @@
 
 ```bash
 brew install yedoma-labs/tap/tasmota-cli
+brew install yedoma-labs/tap/sippiir
 ```
 
 | Formula | Description | Systems |
 | --- | --- | --- |
 | [`tasmota-cli`](https://github.com/yedoma-labs/tasmota-cli) | Find Tasmota devices and calibrate their energy readings, also [for AI agents](https://github.com/yedoma-labs/tasmota-cli/blob/main/docs/mcp.md) | macOS 15+ (Apple Silicon, Intel), Linux (x64, arm64) |
+| [`sippiir`](https://github.com/yedoma-labs/sippiir) | Find and clean up the disk space that development tools leave behind | macOS 15+ (Apple Silicon, Intel), Linux (x64, arm64) |
 
-Upgrade with `brew upgrade tasmota-cli`.
+Upgrade with `brew upgrade`.
 
 ## Updates
 
