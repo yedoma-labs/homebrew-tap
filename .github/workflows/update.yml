@@ -1,0 +1,27 @@
+# Moves the formulae to the latest releases. Pulling them from here needs no secret in the tools' repositories.
+name: update
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: scripts/update.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      # A push with the workflow's token does not start test.yml, so the formulae are tested here.
+      - run: |
+          if git diff --quiet; then exit 0; fi
+          eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+          scripts/test.sh
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: update formulae"
+          git push
