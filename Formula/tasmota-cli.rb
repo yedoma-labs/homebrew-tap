@@ -1,5 +1,5 @@
 class TasmotaCli < Formula
-  desc "Find Tasmota devices and calibrate their voltage readings"
+  desc "Find Tasmota devices and calibrate their energy readings, also via MCP"
   homepage "https://github.com/yedoma-labs/tasmota-cli"
   license "MIT"
 
@@ -7,19 +7,19 @@ class TasmotaCli < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.1.1/tasmota-cli-macos-arm64"
-      sha256 "96c4d3e2e49900a2b74d6166d94fa3c71e4833da8c00c46d6737a80b23aea091"
+      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.2.0/tasmota-cli-macos-arm64"
+      sha256 "96aabe3b60ea1812cd4c5887b74d9935f800975349bb5be9dca4b58a8d155ef1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.1.1/tasmota-cli-linux-arm64"
-      sha256 "9162554458a5f4a6755c550ce9271b3fc45ceb71f5e07a17f27cbe557d4e59fa"
+      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.2.0/tasmota-cli-linux-arm64"
+      sha256 "b9b9afc3a020fb33ae4c3983c69c44bc9edf013db322457200476384946402cf"
     end
     on_intel do
-      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.1.1/tasmota-cli-linux-x64"
-      sha256 "a1d3a37daee46d97ef6b5c062da13b6f7289d0058e70db01e931d37d0bba9d60"
+      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.2.0/tasmota-cli-linux-x64"
+      sha256 "6a2cac6b73c7aed9ef6d241ed736fa1ccec726d9bfb05afa7f72d047c87b0ac6"
     end
   end
 

@@ -6,7 +6,7 @@ brew install yedoma-labs/tap/tasmota-cli
 
 | Formula | Description | Systems |
 | --- | --- | --- |
-| [`tasmota-cli`](https://github.com/yedoma-labs/tasmota-cli) | Find Tasmota devices and calibrate their voltage readings | macOS (Apple Silicon), Linux (x64, arm64) |
+| [`tasmota-cli`](https://github.com/yedoma-labs/tasmota-cli) | Find Tasmota devices and calibrate their energy readings, also [for AI agents](https://github.com/yedoma-labs/tasmota-cli/blob/main/docs/mcp.md) | macOS (Apple Silicon), Linux (x64, arm64) |
 
 Upgrade with `brew upgrade tasmota-cli`.
 
