@@ -7,19 +7,19 @@ class TasmotaCli < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.2.0/tasmota-cli-macos-arm64"
-      sha256 "96aabe3b60ea1812cd4c5887b74d9935f800975349bb5be9dca4b58a8d155ef1"
+      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.4.0/tasmota-cli-macos-arm64"
+      sha256 "c2ed9be60dfbd98d0287ba355883f497a7c09f6591c31fdd47152b613bc7abce"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.2.0/tasmota-cli-linux-arm64"
-      sha256 "b9b9afc3a020fb33ae4c3983c69c44bc9edf013db322457200476384946402cf"
+      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.4.0/tasmota-cli-linux-arm64"
+      sha256 "9a07cd5810f3b8e340157ebeb657d924c613283d79d234d8936f03c975713e64"
     end
     on_intel do
-      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.2.0/tasmota-cli-linux-x64"
-      sha256 "6a2cac6b73c7aed9ef6d241ed736fa1ccec726d9bfb05afa7f72d047c87b0ac6"
+      url "https://github.com/yedoma-labs/tasmota-cli/releases/download/v2.4.0/tasmota-cli-linux-x64"
+      sha256 "51f193140d222138cbf671e85369aa1c34f657aec745712998d5d5a7f91c5bc2"
     end
   end
 
@@ -29,5 +29,6 @@ class TasmotaCli < Formula
 
   test do
     assert_match "Tasmota", shell_output("#{bin}/tasmota-cli --help")
+    assert_match version.to_s, shell_output("#{bin}/tasmota-cli --version")
   end
 end
