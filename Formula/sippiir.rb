@@ -6,24 +6,24 @@ class Sippiir < Formula
   on_macos do
     depends_on macos: :sequoia
     on_arm do
-      url "https://github.com/yedoma-labs/sippiir/releases/download/v0.1.0/sippiir-macos-arm64"
-      sha256 "5dab7330f0d052e992fd1d60aa91aff67d3ca4293b492c824807b66452481b8c"
+      url "https://github.com/yedoma-labs/sippiir/releases/download/v0.1.1/sippiir-macos-arm64"
+      sha256 "cbfeecaa627a99c4d67321d9d8fa312bab4ec8d6bb75a7ef98840ecfaf5d6b52"
     end
     on_intel do
-      url "https://github.com/yedoma-labs/sippiir/releases/download/v0.1.0/sippiir-macos-x64"
-      sha256 "53fa644802163b70b5896fef20749b14e825f3be3b70c231f525eeb3354b2514"
+      url "https://github.com/yedoma-labs/sippiir/releases/download/v0.1.1/sippiir-macos-x64"
+      sha256 "9e270174d1fc43e3bfbd650e680b6e18c5a2d5647dfc6d96eb05040a9c9d4b5a"
     end
   end
 
   on_linux do
     depends_on "glib"
     on_arm do
-      url "https://github.com/yedoma-labs/sippiir/releases/download/v0.1.0/sippiir-linux-arm64"
-      sha256 "535e3d603897876ff0b9782ef4b555a79dde7e6e6f8804034140b7fc9e761c64"
+      url "https://github.com/yedoma-labs/sippiir/releases/download/v0.1.1/sippiir-linux-arm64"
+      sha256 "9c7b61eb6cb5266da04bfff832234b3c7ac00913dbeff5f86545a9bb085ea111"
     end
     on_intel do
-      url "https://github.com/yedoma-labs/sippiir/releases/download/v0.1.0/sippiir-linux-x64"
-      sha256 "14bd389fe9ee02fc03e5df835f01bc23f616e7f6e7a4519265f1cc49d867918c"
+      url "https://github.com/yedoma-labs/sippiir/releases/download/v0.1.1/sippiir-linux-x64"
+      sha256 "87899779280ffc404ba6018a47f757455cf5829b47bce8f6f748cf5debdd6d94"
     end
   end
 
